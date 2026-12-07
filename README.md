@@ -26,7 +26,9 @@ I build backend APIs and prove they work with tests, not demos. I'm studying Sof
 ## 📂 Featured projects
 | Project | What it is | Stack |
 | --- | --- | --- |
-| [TransitWatch AI](https://github.com/Joannaaddo8/TransitWatch-AI) | Transit reliability analytics API and dashboard using GTFS data | Python, FastAPI, pandas, React |
+| **Eagle's Eye** (Teamwork Global Associates, private client project) | Multi-tenant workforce and project management API with role-based and company-level access control and reporting APIs | Python, FastAPI, SQLAlchemy, PostgreSQL, Alembic |
+| **SmartBudget AI** (in progress) | Personal finance API: transactions, savings goals and Dockerized PostgreSQL | Python, FastAPI, PostgreSQL, Docker, Alembic |
+| [TransitWatch AI](https://github.com/Joannaaddo8/TransitWatch-AI) | Transit reliability analytics API and dashboard, tested with pytest and GitHub Actions | Python, FastAPI, pandas, React |
 | [Portfolio site](https://github.com/Joannaaddo8/joanaddo-portfolio) | My full-stack portfolio, live on Netlify | React, Vite |
 
 ## 📫 Connect

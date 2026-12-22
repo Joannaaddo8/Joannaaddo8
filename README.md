@@ -2,7 +2,7 @@
 
 ### AI & Backend Developer · Python · FastAPI · TensorFlow/Keras · PostgreSQL
 
-I build backend APIs and AI features, and I prove they work with automated tests, not demos. I'm in my final semester of Software Engineering Technology – Artificial Intelligence at Centennial College in Toronto, and I'm an ISTQB® Certified Tester (CTFL).
+I train AI models, build the APIs behind them, and test everything so it works in the real world. I'm in my final semester of Software Engineering Technology – Artificial Intelligence at Centennial College in Toronto, and I'm an ISTQB® Certified Tester (CTFL).
 
 **Open to backend and AI developer roles anywhere in Canada or remote.**
 

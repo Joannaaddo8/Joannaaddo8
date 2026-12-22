@@ -4,6 +4,8 @@
 
 I train AI models, build the APIs behind them, and test everything so it works in the real world. I'm in my final semester of Software Engineering Technology – Artificial Intelligence at Centennial College in Toronto, and I'm an ISTQB® Certified Tester (CTFL).
 
+🌐 **Portfolio: [joanna-addo-portfolio.netlify.app](https://joanna-addo-portfolio.netlify.app)**
+
 **Open to backend and AI developer roles anywhere in Canada or remote.**
 
 ## 🔭 What I'm doing now
@@ -51,7 +53,7 @@ I train AI models, build the APIs behind them, and test everything so it works i
 | **Glowpost** (personal project, in progress) | AI assistant for content creators: FastAPI backend, a crew of CrewAI agents and RAG memory with per-user data separation | Python, FastAPI, CrewAI, RAG, pgvector |
 | **SmartBudget AI** (in progress) | Personal finance API: transactions, savings goals and Dockerized PostgreSQL | Python, FastAPI, PostgreSQL, Docker, Alembic |
 | [TransitWatch AI](https://github.com/Joannaaddo8/TransitWatch-AI) | Transit reliability analytics API and dashboard, tested with pytest and GitHub Actions | Python, FastAPI, pandas, React |
-| [Portfolio site](https://github.com/Joannaaddo8/joanaddo-portfolio) | My full-stack portfolio, live on Netlify | React, Vite |
+| [Portfolio site](https://joanna-addo-portfolio.netlify.app) ([code](https://github.com/Joannaaddo8/joanaddo-portfolio)) | My portfolio website, live on Netlify | React, Vite |
 
 ## 📫 Connect
-[LinkedIn](https://www.linkedin.com/in/joanna-addo) · jaddo8@my.centennialcollege.ca
+[Portfolio](https://joanna-addo-portfolio.netlify.app) · [LinkedIn](https://www.linkedin.com/in/joanna-addo) · jaddo8@my.centennialcollege.ca

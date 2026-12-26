@@ -55,5 +55,20 @@ I train AI models, build the APIs behind them, and test everything so it works i
 | [TransitWatch AI](https://github.com/Joannaaddo8/TransitWatch-AI) | Transit reliability analytics API and dashboard, tested with pytest and GitHub Actions | Python, FastAPI, pandas, React |
 | [Portfolio site](https://joanna-addo-portfolio.netlify.app) ([code](https://github.com/Joannaaddo8/joanaddo-portfolio)) | My portfolio website, live on Netlify | React, Vite |
 
+## 🧠 Glowpost: how it's designed
+Glowpost is my AI assistant for content creators (in progress). These are its design diagrams.
+
+**System architecture:** iPhone and web apps, a FastAPI back end with a CrewAI team, OpenAI and Tavily, and Supabase Postgres with pgvector.
+
+<img src="images/glowpost/glowpost-system-architecture.png" alt="Glowpost system architecture diagram" width="800">
+
+**AI agent architecture:** a Growth Strategist leads 5 expert agents, with creator memory, a RAG knowledge library and 2 offline graders.
+
+<img src="images/glowpost/glowpost-ai-agent-architecture.png" alt="Glowpost AI agent architecture diagram" width="800">
+
+**Data model:** the Supabase tables and the Pydantic data shapes the AI returns.
+
+<img src="images/glowpost/glowpost-data-model.png" alt="Glowpost data model diagram" width="800">
+
 ## 📫 Connect
 [Portfolio](https://joanna-addo-portfolio.netlify.app) · [LinkedIn](https://www.linkedin.com/in/joanna-addo) · jaddo8@my.centennialcollege.ca

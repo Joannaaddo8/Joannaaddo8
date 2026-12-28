@@ -8,9 +8,9 @@ I train AI models, build the APIs behind them, and test everything so it works i
 
 **Open to backend and AI developer roles anywhere in Canada or remote.**
 
-## 🔭 What I'm doing now
+## 💼 Recent work
 - **Full Stack Developer, Teamwork Global Associates** (Jan 2026 – present): I designed, built and deployed their site and workforce management platform (see below).
-- **Backend Lead (co-op placement), Budtenders Association** (Oct 2026 – present): backend for a training platform, with a focus on security, data integrity and automated testing (TypeScript, Node.js, Next.js, Payload CMS, PostgreSQL, Vitest).
+- **Backend Lead (co-op placement), Budtenders Association** (Oct – Dec 2026): backend for a training platform, with a focus on security, data integrity and automated testing (TypeScript, Node.js, Next.js, Payload CMS, PostgreSQL, Vitest).
 
 ## 🌱 Currently learning
 - Data structures & algorithms in Python

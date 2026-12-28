@@ -55,7 +55,7 @@ The client had sites in several regions and no day-to-day view of who was on sit
 - GPS and selfie check-in, with late or out-of-area check-ins flagged
 - Daily photo reports that managers approve or send back, and a live site map
 - Role-based access for admins, managers and site staff
-- Docker on AWS over HTTPS, CI/CD to staging then one-click production, nightly backups
+- Deployed with Docker to the client's staging environment on AWS Lightsail over HTTPS, with CI/CD in GitHub Actions and nightly backups
 
 `React + TypeScript` `FastAPI` `PostgreSQL` `Docker on AWS Lightsail` `GitHub Actions`
 

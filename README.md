@@ -9,7 +9,7 @@ I train AI models, build the APIs behind them, and test everything so it works i
 **Open to backend and AI developer roles anywhere in Canada or remote.**
 
 ## 🔭 What I'm doing now
-- **Full Stack Developer, Teamwork Global Associates** (Jan 2026 – present): gathered requirements from the client's operations and technical managers, then designed, built and deployed a site and workforce management platform. React + TypeScript PWA, Python/FastAPI REST API and PostgreSQL, with role-based access, shipped with Docker on AWS Lightsail behind Caddy, and GitHub Actions running pytest and Vitest on every change.
+- **Full Stack Developer, Teamwork Global Associates** (Jan 2026 – present): I designed, built and deployed their site and workforce management platform (see below).
 - **Backend Lead (co-op placement), Budtenders Association** (Oct 2026 – present): backend for a training platform, with a focus on security, data integrity and automated testing (TypeScript, Node.js, Next.js, Payload CMS, PostgreSQL, Vitest).
 
 ## 🌱 Currently learning
@@ -45,30 +45,56 @@ I train AI models, build the APIs behind them, and test everything so it works i
 ![AWS](https://img.shields.io/badge/AWS_Lightsail-232F3E?logo=amazonwebservices&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
 
-## 📂 Featured projects
+## 🚀 Three projects I'm proud of
+Each one has a demo, write-up and diagrams on my [portfolio](https://joanna-addo-portfolio.netlify.app/projects). The code for all three is private (client and school work), so the portfolio is the place to see them.
+
+### 🏗️ Site and workforce management platform
+**Client work · Teamwork Global Associates · 2026**
+
+The client had sites in several regions and no day-to-day view of who was on site or which site needed attention. I gathered the requirements from their managers, then designed, built and deployed the platform.
+- GPS and selfie check-in, with late or out-of-area check-ins flagged
+- Daily photo reports that managers approve or send back, and a live site map
+- Role-based access for admins, managers and site staff
+- Deployed with Docker to the client's staging environment on AWS Lightsail over HTTPS, with CI/CD in GitHub Actions and nightly backups
+
+`React + TypeScript` `FastAPI` `PostgreSQL` `Docker on AWS Lightsail` `GitHub Actions`
+
+<img src="images/projects/tga-architecture.png" alt="Workforce platform architecture: phones and laptops reach a Caddy HTTPS front door on AWS Lightsail, which runs production and staging web and API containers backed by PostgreSQL with nightly backups. GitHub Actions tests every pull request and deploys." width="800">
+
+### ♻️ Smart Recycling Sorter
+**AI · School project · I led a team of 6 · Centennial College, Fall 2026**
+
+Snap a photo of your trash and the app tells you which Toronto bin it goes in. I shared out the work and built the AI behind it.
+- Chose the data source and finished the data transformation
+- Built and trained the image model (MobileNetV2, transfer learning): **83.4% accuracy and macro F1 0.815 on 379 unseen photos**
+- Built the chatbot: RAG on Toronto's waste rules, with a neural-network router (86% on test questions) that turns away off-topic questions
+- Set up CI/CD in GitHub Actions that retests the model and the API on every pull request
+
+Teammates built the backend, the front end and the data extraction.
+
+`TensorFlow/Keras` `MobileNetV2` `FastAPI` `LangGraph` `RAG` `GitHub Actions`
+
+<img src="images/projects/srs-architecture.png" alt="Smart Recycling Sorter architecture: a React front end calls a FastAPI back end with the image model, Gemini disposal tips and a LangGraph assistant with a neural-network router. Parts I built are marked." width="800">
+
+### ✨ Glowpost 🚧 in progress
+**AI · Personal project**
+
+An AI assistant for content creators, on iPhone and the web. I wrote the requirements and 181 test cases first, then designed a FastAPI backend with CrewAI agents and a RAG memory in Supabase.
+- Built so far: the Growth Strategist agent behind the Ask Glowpost chat, a Caption Writer agent, and two offline graders that check answer quality
+- Next: the other planned agents, a live app and a demo video
+
+`FastAPI` `CrewAI` `RAG · pgvector` `Supabase` `React Native`
+
+<img src="images/glowpost/glowpost-system-architecture.png" alt="Glowpost system architecture: iPhone and web apps, a FastAPI back end with a CrewAI team, OpenAI and Tavily, and Supabase Postgres with pgvector." width="800">
+
+More Glowpost designs: [AI agent architecture](images/glowpost/glowpost-ai-agent-architecture.png) · [data model](images/glowpost/glowpost-data-model.png)
+
+## 📂 More projects
 | Project | What it is | Stack |
 | --- | --- | --- |
-| **Teamwork Global Associates** (private client project) | Site and workforce management platform: GPS and selfie check-in, daily photo reports, manager dashboards and a live site map, with role-based access. Deployed on AWS with CI/CD | React, TypeScript, FastAPI, SQLAlchemy, PostgreSQL, Alembic, Docker, AWS Lightsail, Caddy, GitHub Actions |
-| **Smart Recycling Sorter** (6-person school project, I led the team) | AI app that classifies photos of household waste into 6 materials. I trained the MobileNetV2 transfer-learning model (83.4% test accuracy) and automated its testing in GitHub Actions | Python, TensorFlow/Keras, FastAPI, LangGraph, RAG, GitHub Actions |
-| **Glowpost** (personal project, in progress) | AI assistant for content creators: FastAPI backend, a crew of CrewAI agents and RAG memory with per-user data separation | Python, FastAPI, CrewAI, RAG, pgvector |
-| **SmartBudget AI** (in progress) | Personal finance API: transactions, savings goals and Dockerized PostgreSQL | Python, FastAPI, PostgreSQL, Docker, Alembic |
 | [TransitWatch AI](https://github.com/Joannaaddo8/TransitWatch-AI) | Transit reliability analytics API and dashboard, tested with pytest and GitHub Actions | Python, FastAPI, pandas, React |
+| **SmartBudget AI** (in progress) | Personal finance API: transactions, savings goals and Dockerized PostgreSQL | Python, FastAPI, PostgreSQL, Docker, Alembic |
 | [Portfolio site](https://joanna-addo-portfolio.netlify.app) ([code](https://github.com/Joannaaddo8/joanaddo-portfolio)) | My portfolio website, live on Netlify | React, Vite |
-
-## 🧠 Glowpost: how it's designed
-Glowpost is my AI assistant for content creators (in progress). These are its design diagrams.
-
-**System architecture:** iPhone and web apps, a FastAPI back end with a CrewAI team, OpenAI and Tavily, and Supabase Postgres with pgvector.
-
-<img src="images/glowpost/glowpost-system-architecture.png" alt="Glowpost system architecture diagram" width="800">
-
-**AI agent architecture:** a Growth Strategist leads 5 expert agents, with creator memory, a RAG knowledge library and 2 offline graders.
-
-<img src="images/glowpost/glowpost-ai-agent-architecture.png" alt="Glowpost AI agent architecture diagram" width="800">
-
-**Data model:** the Supabase tables and the Pydantic data shapes the AI returns.
-
-<img src="images/glowpost/glowpost-data-model.png" alt="Glowpost data model diagram" width="800">
 
 ## 📫 Connect
 [Portfolio](https://joanna-addo-portfolio.netlify.app) · [LinkedIn](https://www.linkedin.com/in/joanna-addo) · jaddo8@my.centennialcollege.ca
